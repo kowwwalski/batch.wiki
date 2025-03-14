@@ -7,6 +7,9 @@ systeminfo | findstr /I /C:"system boot"
 pause
 ```
 
+### Find out network port state
+`netstat -ano -P tcp | .\findstr.exe /I "8080"` 
+
 ### Get Wi-Fi BSSID
 `netsh wlan sh int | findstr /I bssid`
 
